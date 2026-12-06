@@ -1,5 +1,80 @@
 # Favourite albums — pulled from your Spotify saved library by scripts/pull-spotify-albums.py.
 # Add/rewrite the 'note' fields by hand; they are what show when you hover a cover.
+- title: Let's Talk (Original Motion Picture Soundtrack)
+  artist: Ram Sampath
+  year: '2002'
+  image: /images/albums/let-s-talk-original-motion-picture-soundtrack-ram-sampath.jpg
+  note: ''
+- title: Charanjit Singh - Instrumental
+  artist: Charanjit Singh
+  year: '1975'
+  image: /images/albums/charanjit-singh-instrumental-charanjit-singh.jpg
+  note: ''
+- title: 'amnesia: side A'
+  artist: sufr
+  year: '2025'
+  image: /images/albums/amnesia-side-a-sufr.jpg
+  note: ''
+- title: Curb Side Service
+  artist: Prince Ali
+  year: '2007'
+  image: /images/albums/curb-side-service-prince-ali.jpg
+  note: ''
+- title: As Daylight Dies (Special Edition)
+  artist: Killswitch Engage
+  year: '2007'
+  image: /images/albums/as-daylight-dies-special-edition-killswitch-engage.jpg
+  note: ''
+- title: good kid, m.A.A.d city (Deluxe)
+  artist: Kendrick Lamar
+  year: '2012'
+  image: /images/albums/good-kid-m-a-a-d-city-deluxe-kendrick-lamar.jpg
+  note: ''
+- title: Rebel
+  artist: EsDeeKid
+  year: '2025'
+  image: /images/albums/rebel-esdeekid.jpg
+  note: ''
+- title: Frailty (Deluxe)
+  artist: Jane Remover
+  year: '2026'
+  image: /images/albums/frailty-deluxe-jane-remover.jpg
+  note: ''
+- title: 'The Matrix Reloaded: The Album'
+  artist: Various Artists
+  year: '2009'
+  image: /images/albums/the-matrix-reloaded-the-album-various-artists.jpg
+  note: ''
+- title: Avial
+  artist: Avial
+  year: '2008'
+  image: /images/albums/avial-avial.jpg
+  note: ''
+- title: Without Warning
+  artist: 21 Savage, Offset, Metro Boomin
+  year: '2017'
+  image: /images/albums/without-warning-21-savage.jpg
+  note: ''
+- title: Cornershop & The Double 'O' Groove Of
+  artist: Cornershop
+  year: '2011'
+  image: /images/albums/cornershop-the-double-o-groove-of-cornershop.jpg
+  note: ''
+- title: Naadan Trendsetter
+  artist: Saint Moose
+  year: '2023'
+  image: /images/albums/naadan-trendsetter-saint-moose.jpg
+  note: ''
+- title: Bounce & Salute (Hifi Sean Mix)
+  artist: Cornershop, Bubbley Kaur, Hifi Sean
+  year: '2026'
+  image: /images/albums/bounce-salute-hifi-sean-mix-cornershop.jpg
+  note: ''
+- title: Bars On Guitars
+  artist: Hip-Hop IQ
+  year: '2026'
+  image: /images/albums/bars-on-guitars-hip-hop-iq.jpg
+  note: ''
 - title: The Never Story
   artist: JID
   year: '2017'
@@ -50,15 +125,15 @@
   year: '2025'
   image: /images/albums/alfredo-2-freddie-gibbs.jpg
   note: ''
-- title: Head Hunters
-  artist: Herbie Hancock
-  year: '1973'
-  image: /images/albums/head-hunters-herbie-hancock.jpg
-  note: ''
 - title: The Miseducation of Lauryn Hill
   artist: Ms. Lauryn Hill
   year: '1998'
   image: /images/albums/the-miseducation-of-lauryn-hill-ms-lauryn-hill.jpg
+  note: ''
+- title: Head Hunters
+  artist: Herbie Hancock
+  year: '1973'
+  image: /images/albums/head-hunters-herbie-hancock.jpg
   note: ''
 - title: Stankonia (Deluxe Version)
   artist: Outkast
@@ -70,45 +145,15 @@
   year: '2009'
   image: /images/albums/for-the-whole-world-to-see-death.jpg
   note: ''
-- title: CREAM
-  artist: Kassa Overall
-  year: '2025'
-  image: /images/albums/cream-kassa-overall.jpg
-  note: ''
-- title: open this wall
-  artist: berlioz
-  year: '2024'
-  image: /images/albums/open-this-wall-berlioz.jpg
-  note: ''
 - title: Maxwell's Urban Hang Suite
   artist: Maxwell
   year: '1996'
   image: /images/albums/maxwell-s-urban-hang-suite-maxwell.jpg
   note: ''
-- title: Off the Wall
-  artist: Michael Jackson
-  year: '1979'
-  image: /images/albums/off-the-wall-michael-jackson.jpg
-  note: ''
-- title: Sacrament (15th Anniversary Edition)
-  artist: Lamb of God
-  year: '2006'
-  image: /images/albums/sacrament-15th-anniversary-edition-lamb-of-god.jpg
-  note: ''
-- title: Voodoo
-  artist: D'Angelo
-  year: '2000'
-  image: /images/albums/voodoo-d-angelo.jpg
-  note: ''
 - title: LOVE IS THE LAW
   artist: Love Spells
   year: '2026'
   image: /images/albums/love-is-the-law-love-spells.jpg
-  note: ''
-- title: Naadan Trendsetter
-  artist: Saint Moose
-  year: '2023'
-  image: /images/albums/naadan-trendsetter-saint-moose.jpg
   note: ''
 - title: Hot Koki
   artist: Tala André Marie
@@ -119,11 +164,6 @@
   artist: Motherjane
   year: '2026'
   image: /images/albums/dobareh-motherjane.jpg
-  note: ''
-- title: Avial
-  artist: Avial
-  year: '2008'
-  image: /images/albums/avial-avial.jpg
   note: ''
 - title: GREENGREEN
   artist: CORTIS
@@ -139,11 +179,6 @@
   artist: RIDGE RACER Series, Bandai Namco Game Music
   year: '2024'
   image: /images/albums/psp-ridge-racer-original-soundtrack-ridge-racer-series.jpg
-  note: ''
-- title: Without Warning
-  artist: 21 Savage, Offset, Metro Boomin
-  year: '2017'
-  image: /images/albums/without-warning-21-savage.jpg
   note: ''
 - title: Madvillainy
   artist: Madvillain, Madlib, MF DOOM
@@ -170,15 +205,20 @@
   year: '2019'
   image: /images/albums/legend-jannabi.jpg
   note: ''
+- title: CREAM
+  artist: Kassa Overall
+  year: '2025'
+  image: /images/albums/cream-kassa-overall.jpg
+  note: ''
 - title: Random Access Memories (10th Anniversary Edition)
   artist: Daft Punk
   year: '2023'
   image: /images/albums/random-access-memories-10th-anniversary-edition-daft-punk.jpg
   note: ''
-- title: 'amnesia: side A'
-  artist: sufr
-  year: '2025'
-  image: /images/albums/amnesia-side-a-sufr.jpg
+- title: Sacrament (15th Anniversary Edition)
+  artist: Lamb of God
+  year: '2006'
+  image: /images/albums/sacrament-15th-anniversary-edition-lamb-of-god.jpg
   note: ''
 - title: Restless | Relentless
   artist: Sutej Singh
@@ -194,16 +234,6 @@
   artist: Ram Sampath
   year: '2011'
   image: /images/albums/delhi-belly-original-motion-picture-soundtrack-ram-sampath.jpg
-  note: ''
-- title: good kid, m.A.A.d city (Deluxe)
-  artist: Kendrick Lamar
-  year: '2012'
-  image: /images/albums/good-kid-m-a-a-d-city-deluxe-kendrick-lamar.jpg
-  note: ''
-- title: 'The Matrix Reloaded: The Album'
-  artist: Various Artists
-  year: '2009'
-  image: /images/albums/the-matrix-reloaded-the-album-various-artists.jpg
   note: ''
 - title: NEVER ENOUGH
   artist: Daniel Caesar
@@ -235,11 +265,6 @@
   year: '2002'
   image: /images/albums/songs-for-the-deaf-queens-of-the-stone-age.jpg
   note: ''
-- title: As Daylight Dies (Special Edition)
-  artist: Killswitch Engage
-  year: '2007'
-  image: /images/albums/as-daylight-dies-special-edition-killswitch-engage.jpg
-  note: ''
 - title: Let God Sort Em Out
   artist: Clipse, Pusha T, Malice
   year: '2025'
@@ -249,6 +274,11 @@
   artist: HYUKOH, 落日飛車 Sunset Rollercoaster
   year: '2024'
   image: /images/albums/aaa-hyukoh.jpg
+  note: ''
+- title: Voodoo
+  artist: D'Angelo
+  year: '2000'
+  image: /images/albums/voodoo-d-angelo.jpg
   note: ''
 - title: RUAB (DIRECTOR's CUT)
   artist: Dhanji
@@ -270,6 +300,11 @@
   year: '1994'
   image: /images/albums/the-best-of-sade-sade.jpg
   note: ''
+- title: Off the Wall
+  artist: Michael Jackson
+  year: '1979'
+  image: /images/albums/off-the-wall-michael-jackson.jpg
+  note: ''
 - title: The Black Parade
   artist: My Chemical Romance
   year: '2006'
@@ -280,10 +315,10 @@
   year: '2003'
   image: /images/albums/absolution-muse.jpg
   note: ''
-- title: Rebel
-  artist: EsDeeKid
-  year: '2025'
-  image: /images/albums/rebel-esdeekid.jpg
+- title: open this wall
+  artist: berlioz
+  year: '2024'
+  image: /images/albums/open-this-wall-berlioz.jpg
   note: ''
 - title: AVIAL
   artist: Avial
