@@ -1,5 +1,15 @@
 # Favourite albums — pulled from your Spotify saved library by scripts/pull-spotify-albums.py.
 # Add/rewrite the 'note' fields by hand; they are what show when you hover a cover.
+- title: COLOR OUTSIDE THE LINES
+  artist: CORTIS
+  year: '2025'
+  image: /images/albums/color-outside-the-lines-cortis.jpg
+  note: ''
+- title: Hot Shot
+  artist: Shaggy
+  year: '2000'
+  image: /images/albums/hot-shot-shaggy.jpg
+  note: ''
 - title: Let's Talk (Original Motion Picture Soundtrack)
   artist: Ram Sampath
   year: '2002'
@@ -9,11 +19,6 @@
   artist: Charanjit Singh
   year: '1975'
   image: /images/albums/charanjit-singh-instrumental-charanjit-singh.jpg
-  note: ''
-- title: 'amnesia: side A'
-  artist: sufr
-  year: '2025'
-  image: /images/albums/amnesia-side-a-sufr.jpg
   note: ''
 - title: Curb Side Service
   artist: Prince Ali
@@ -34,11 +39,6 @@
   artist: EsDeeKid
   year: '2025'
   image: /images/albums/rebel-esdeekid.jpg
-  note: ''
-- title: Frailty (Deluxe)
-  artist: Jane Remover
-  year: '2026'
-  image: /images/albums/frailty-deluxe-jane-remover.jpg
   note: ''
 - title: 'The Matrix Reloaded: The Album'
   artist: Various Artists
@@ -64,21 +64,6 @@
   artist: Saint Moose
   year: '2023'
   image: /images/albums/naadan-trendsetter-saint-moose.jpg
-  note: ''
-- title: Bounce & Salute (Hifi Sean Mix)
-  artist: Cornershop, Bubbley Kaur, Hifi Sean
-  year: '2026'
-  image: /images/albums/bounce-salute-hifi-sean-mix-cornershop.jpg
-  note: ''
-- title: Bars On Guitars
-  artist: Hip-Hop IQ
-  year: '2026'
-  image: /images/albums/bars-on-guitars-hip-hop-iq.jpg
-  note: ''
-- title: The Never Story
-  artist: JID
-  year: '2017'
-  image: /images/albums/the-never-story-jid.jpg
   note: ''
 - title: The Forever Story (Extended Version)
   artist: JID
@@ -115,11 +100,6 @@
   year: '2017'
   image: /images/albums/straight-from-the-heart-patrice-rushen.jpg
   note: ''
-- title: COLOR OUTSIDE THE LINES
-  artist: CORTIS
-  year: '2025'
-  image: /images/albums/color-outside-the-lines-cortis.jpg
-  note: ''
 - title: Alfredo 2
   artist: Freddie Gibbs, The Alchemist
   year: '2025'
@@ -140,11 +120,6 @@
   year: '2020'
   image: /images/albums/stankonia-deluxe-version-outkast.jpg
   note: ''
-- title: …For The Whole World To See
-  artist: Death
-  year: '2009'
-  image: /images/albums/for-the-whole-world-to-see-death.jpg
-  note: ''
 - title: Maxwell's Urban Hang Suite
   artist: Maxwell
   year: '1996'
@@ -155,20 +130,10 @@
   year: '2026'
   image: /images/albums/love-is-the-law-love-spells.jpg
   note: ''
-- title: Hot Koki
-  artist: Tala André Marie
-  year: '1975'
-  image: /images/albums/hot-koki-tala-andr-marie.jpg
-  note: ''
 - title: Dobareh
   artist: Motherjane
   year: '2026'
   image: /images/albums/dobareh-motherjane.jpg
-  note: ''
-- title: GREENGREEN
-  artist: CORTIS
-  year: '2026'
-  image: /images/albums/greengreen-cortis.jpg
   note: ''
 - title: Kehlani
   artist: Kehlani
@@ -184,11 +149,6 @@
   artist: Madvillain, Madlib, MF DOOM
   year: '2004'
   image: /images/albums/madvillainy-madvillain.jpg
-  note: ''
-- title: Funkadelic (2025 Remastered)
-  artist: Funkadelic
-  year: '2025'
-  image: /images/albums/funkadelic-2025-remastered-funkadelic.jpg
   note: ''
 - title: Taare Zameen Par
   artist: Shankar-Ehsaan-Loy, Shailendra Barve
@@ -295,11 +255,6 @@
   year: '1992'
   image: /images/albums/love-deluxe-sade.jpg
   note: ''
-- title: The Best of Sade
-  artist: Sade
-  year: '1994'
-  image: /images/albums/the-best-of-sade-sade.jpg
-  note: ''
 - title: Off the Wall
   artist: Michael Jackson
   year: '1979'
@@ -319,11 +274,6 @@
   artist: berlioz
   year: '2024'
   image: /images/albums/open-this-wall-berlioz.jpg
-  note: ''
-- title: AVIAL
-  artist: Avial
-  year: '2022'
-  image: /images/albums/avial-avial-2.jpg
   note: ''
 - title: Chef [Original Soundtrack Album]
   artist: Various Artists
