@@ -1,5 +1,11 @@
 {{ define "main" }}
 <style>
+/* This page's album grid breaks out to ~1100px, so widen the content card
+   here to contain it instead of letting the grid spill off the cream card. */
+body {
+  max-width: 1180px;
+}
+
 #album-container {
   display: flex;
   gap: 28px;
