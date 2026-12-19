@@ -1,5 +1,6 @@
 ---
 title: "Bear"
+description: "An overview of Bear, a lightweight blogging platform focused on fast, search-engine-friendly websites."
 menu: "main"
 weight: 20
 ---

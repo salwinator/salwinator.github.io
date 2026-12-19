@@ -1,5 +1,6 @@
 ---
 title: "Hugo"
+description: "An overview of Hugo, the open-source static site generator used to build this blog."
 menu: "main"
 weight: 10
 ---

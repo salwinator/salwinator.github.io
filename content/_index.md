@@ -1,5 +1,6 @@
 ---
 title: "Home"
+description: "Personal blog by Salwyn Mathew covering software, projects, music, and life."
 menu: "main"
 weight: 1
 ---
